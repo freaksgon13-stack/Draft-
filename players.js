@@ -1,0 +1,1 @@
+const ICON_PLAYERS = ["Cristiano Ronaldo", "Lionel Messi", "Ronaldo Nazario", "Ronaldinho", "Zidane", "Pele", "Maradona", "Kaka", "Xavi", "Iniesta", "Thierry Henry", "Cruyff", "Bobby Charlton", "Roberto Carlos", "Maldini", "Cafu", "Baggio", "Beckham", "Eusebio", "Figo"];
